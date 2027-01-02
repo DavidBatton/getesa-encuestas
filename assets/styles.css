@@ -1,0 +1,223 @@
+
+/* =====================================
+   ENCUESTA CIUDADANA GETESA
+   Hoja de estilos principal
+===================================== */
+
+:root {
+    --azul-oscuro: #082b50;
+    --azul: #0877bd;
+    --azul-claro: #eaf5fc;
+    --verde: #159b70;
+    --texto: #263746;
+    --gris: #64748b;
+    --blanco: #ffffff;
+    --fondo: #f4f7fa;
+    --borde: #dce5ec;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    padding: 20px 0;
+}
+
+.encabezado-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.marca {
+    display: flex;
+    flex-direction: column;
+}
+
+.marca-nombre {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.marca-descripcion {
+    font-size: 13px;
+    color: #c5d9e9;
+}
+
+.etiqueta-pais {
+    background: rgba(255,255,255,0.12);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    padding: 65px 0 75px;
+}
+
+.etiqueta-seccion {
+    display: inline-block;
+    color: var(--azul);
+    background: var(--azul-claro);
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: var(--azul-oscuro);
+    font-size: 42px;
+    line-height: 1.2;
+    max-width: 750px;
+    margin-bottom: 20px;
+}
+
+.introduccion {
+    color: var(--gris);
+    font-size: 17px;
+    max-width: 760px;
+    margin-bottom: 35px;
+}
+
+/* AVISOS */
+
+.aviso-geografico,
+.privacidad {
+    display: flex;
+    gap: 18px;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+}
+
+.aviso-geografico {
+    border-left: 5px solid var(--azul);
+}
+
+.privacidad {
+    border-left: 5px solid var(--verde);
+}
+
+.aviso-icono,
+.privacidad-icono {
+    font-size: 27px;
+}
+
+.aviso-geografico h2,
+.privacidad h2 {
+    color: var(--azul-oscuro);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.aviso-geografico p,
+.privacidad p {
+    color: var(--gris);
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* BOTÓN */
+
+.inicio {
+    text-align: center;
+    padding: 35px 0 10px;
+}
+
+#btnComenzar {
+    background: var(--azul);
+    color: var(--blanco);
+    border: none;
+    border-radius: 7px;
+    padding: 15px 35px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+#estadoAcceso {
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--gris);
+}
+
+/* PIE DE PÁGINA */
+
+.pie {
+    background: var(--azul-oscuro);
+    color: #c5d9e9;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 13px;
+}
+
+.pie p {
+    margin: 4px 0;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 650px) {
+
+    .presentacion {
+        padding: 40px 0;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .introduccion {
+        font-size: 15px;
+    }
+
+    .encabezado-contenido {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aviso-geografico,
+    .privacidad {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .aviso-geografico h2,
+    .privacidad h2 {
+        font-size: 17px;
+    }
+
+    #btnComenzar {
+        width: 100%;
+    }
+}
